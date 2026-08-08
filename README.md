@@ -152,9 +152,6 @@ http://localhost:8000/redoc
 - Debe contemplar, que para registrar usuarios, debe hacerlo desde aquí y no desde la interfaz gráfica. Primero es necesario crear uno o más tipos de documento y posteriormente crear un usuario con alguno de los tipos de documentos previamente creados; y de esta manera, podrá porbar el login en la interfaz grafica.
 - El token de acceso y la información de logueo del usuario, se está alojando en el SessionStorage del navegador por el momento.
 
-## Créditos
-### Proyecto desarrollado por: Julian Ferrer, Jorge Arenas, Mauricio Marquez y Emmanuel Calad.
-
 ## Imágenes Docker públicas:
 
 ### Docker Compose y Despliegue:
